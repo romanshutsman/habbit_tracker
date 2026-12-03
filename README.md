@@ -19,15 +19,21 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for structure, data model, and tech stack
 flutter test
 ```
 
+## Build
+
+```
+flutter build ios --release
+flutter build apk --release
+flutter build web --release
+
+flutter build macos --release
+flutter build windows --release
+flutter build linux --release
+```
+
 ## Web (GitHub Pages)
 
 Live demo: **https://romanshutsman.github.io/habbit_tracker/**
 
 Pushes to `main` build web and update the `gh-pages` branch (see [deploy workflow](.github/workflows/deploy-web.yml)).
 
-**One-time (required or you get 404):**
-
-1. [Settings → Pages](https://github.com/romanshutsman/habbit_tracker/settings/pages)
-2. **Build and deployment → Source:** *Deploy from a branch*
-3. **Branch:** `gh-pages` / folder `/ (root)` → **Save**
-4. Wait 1–2 minutes after the latest [Actions](https://github.com/romanshutsman/habbit_tracker/actions) run is green.
