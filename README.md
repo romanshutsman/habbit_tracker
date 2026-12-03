@@ -23,6 +23,11 @@ flutter test
 
 Live demo: **https://romanshutsman.github.io/habbit_tracker/**
 
-Pushes to `main` run [`.github/workflows/deploy-web.yml`](.github/workflows/deploy-web.yml) (`flutter build web` with base path `/habbit_tracker/`).
+Pushes to `main` build web and update the `gh-pages` branch (see [deploy workflow](.github/workflows/deploy-web.yml)).
 
-One-time in the repo on GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+**One-time (required or you get 404):**
+
+1. [Settings → Pages](https://github.com/romanshutsman/habbit_tracker/settings/pages)
+2. **Build and deployment → Source:** *Deploy from a branch*
+3. **Branch:** `gh-pages` / folder `/ (root)` → **Save**
+4. Wait 1–2 minutes after the latest [Actions](https://github.com/romanshutsman/habbit_tracker/actions) run is green.
